@@ -1,40 +1,47 @@
-# Awesome-Continuous-Code-Profiling
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Continuous Code Profiling Banner" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/Focus-Continuous%20Profiling-orange?style=flat-square" alt="Focus: Continuous Profiling" />
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
 # Awesome Continuous Code Profiling 🌟
 
-
-
-> **Top Continuous Code Profiling (Opensource)**  
-
-> A curated list of the best continuous / always-on code profilers for production environments — with a strong focus on **open-source** and self-hostable solutions.  
-
+> **Top Continuous Code Profiling Tools (Open-Source & Enterprise SaaS)**  
+> A curated, SEO-friendly directory of the best **continuous, always-on code profilers** for production environments — with a strong focus on **open-source, eBPF-powered, and self-hostable observability solutions**.  
 > 🌟 **Star if you like it!** 🌟
 
+Continuous code profiling (often called the **fourth pillar of observability** alongside logs, metrics, and traces) collects CPU, memory, heap, and I/O profiles from live production applications with near-zero overhead. It stores historical profiling data over time and lets engineering teams query interactive **flame graphs**, compare deployments, and pinpoint expensive lines of code.
 
+This list prioritizes **open-source GitHub projects and self-hostable tools** while keeping **SaaS / hosted observability platforms** clearly separated.
 
-Continuous profiling collects CPU, memory, and other profiles from running applications with very low overhead, stores them over time, and lets you query flame graphs and compare periods. Commercial platforms such as Datadog Continuous Profiler, New Relic, Dynatrace, and Polar Signals Cloud offer polished hosted experiences, while mature open-source projects (Grafana Pyroscope, Parca, Intel Continuous Profiler / gProfiler, and others) enable full self-hosting and deep customization.
+---
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-This list prioritizes **open-source GitHub projects and self-hostable tools** while keeping SaaS/hosted platforms clearly separated.
+---
 
+## 📊 Sector Overview & Market Dynamics
 
+- **Estimated Market Size:** The broader Application Performance Monitoring (APM) and observability market—within which continuous profiling is rapidly emerging as the "fourth pillar"—is a multi-billion-dollar global sector, with leading pure-play observability vendors generating $1.8B–$4.5B+ in annual revenue each.
+- **Market Concentration:** The **broader APM/observability market is moderately concentrated and actively consolidating** around major full-stack platform giants (e.g., Datadog, Dynatrace, Cisco/AppDynamics/Splunk, New Relic, and Elastic). By contrast, **standalone continuous profiling remains moderately fragmented** across specialized open-source projects, eBPF agents, and language-specific profilers, though emerging standards like **OpenTelemetry Profiles** are driving interoperability and convergence.
 
-## Table of Contents
+---
 
-
-
-- [SaaS / Hosted Platforms](#saas--hosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS / Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 These are popular commercial continuous profiling and APM platforms, sorted by company size (valuation / revenue, descending):
 
@@ -51,150 +58,84 @@ These are popular commercial continuous profiling and APM platforms, sorted by c
 | **[Polar Signals Cloud](https://www.polarsignals.com/)** | Hosted eBPF-based continuous profiling service built by the creators of Parca. | $50 per 100 million samples/month | 14-day free trial of Pro tier with rate limits (no permanent free tier) | Dash0 (acquired Polar Signals; Dash0 valued at $1B) |
 | **[JProfiler](https://www.ej-technologies.com/products/jprofiler/overview.html)** | Commercial Java profiler for production and development environments. | $549 one-time (Single Developer perpetual license); $2,199 (Floating license) | 10-day fully functional free trial (no feature restrictions) | ej-technologies GmbH (privately held, undisclosed revenue; 30,000+ customers) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+Open-source continuous profilers, eBPF agents, and flame graph tools that can be self-hosted—sorted by GitHub stars (descending):
 
+- **[brendangregg/FlameGraph](https://github.com/brendangregg/FlameGraph)** [![GitHub Repo stars](https://img.shields.io/github/stars/brendangregg/FlameGraph?style=social&color=white)](https://github.com/brendangregg/FlameGraph/stargazers)  
+  The canonical stack trace visualizer that converts profiled stack samples into interactive SVG flame graphs for CPU and memory analysis.
 
+- **[benfred/py-spy](https://github.com/benfred/py-spy)** [![GitHub Repo stars](https://img.shields.io/github/stars/benfred/py-spy?style=social&color=white)](https://github.com/benfred/py-spy/stargazers)  
+  Sampling profiler for Python written in Rust. Extremely low overhead, safe for production, and can attach to running processes without restarting.
 
-Open-source continuous profilers and related tools that can be self-hosted. These form the core of modern always-on profiling stacks.
+- **[grafana/pyroscope](https://github.com/grafana/pyroscope)** [![GitHub Repo stars](https://img.shields.io/github/stars/grafana/pyroscope?style=social&color=white)](https://github.com/grafana/pyroscope/stargazers)  
+  Leading open-source continuous profiling database (AGPL-3.0). Stores CPU, memory, and other profiles over time, supports many languages, and integrates tightly with Grafana.
 
+- **[google/pprof](https://github.com/google/pprof)** [![GitHub Repo stars](https://img.shields.io/github/stars/google/pprof?style=social&color=white)](https://github.com/google/pprof/stargazers)  
+  Go’s profiling format, visualization, and analysis toolset—widely adopted as the standard interchange format across continuous profilers.
 
+- **[async-profiler/async-profiler](https://github.com/async-profiler/async-profiler)** [![GitHub Repo stars](https://img.shields.io/github/stars/async-profiler/async-profiler?style=social&color=white)](https://github.com/async-profiler/async-profiler/stargazers)  
+  Low-overhead sampling CPU and heap profiler for Java/JVM applications that avoids the safepoint bias problem in production.
 
-### Leading Continuous Profilers
+- **[parca-dev/parca](https://github.com/parca-dev/parca)** [![GitHub Repo stars](https://img.shields.io/github/stars/parca-dev/parca?style=social&color=white)](https://github.com/parca-dev/parca/stargazers)  
+  Open-source continuous profiling system using eBPF (Apache-2.0). Collects stack traces with near-zero overhead (no code changes) and stores/queries profiles with Prometheus-style labels.
 
+- **[open-telemetry/opentelemetry-ebpf-profiler](https://github.com/open-telemetry/opentelemetry-ebpf-profiler)** [![GitHub Repo stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-ebpf-profiler?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-ebpf-profiler/stargazers)  
+  OpenTelemetry’s whole-system, eBPF-based continuous profiler supporting native, JVM, Python, Go, and more without instrumentation.
 
+- **[rbspy/rbspy](https://github.com/rbspy/rbspy)** [![GitHub Repo stars](https://img.shields.io/github/stars/rbspy/rbspy?style=social&color=white)](https://github.com/rbspy/rbspy/stargazers)  
+  Low-overhead sampling profiler for Ruby written in Rust, designed to safely profile live Ruby processes in production.
 
-- **[grafana/pyroscope](https://github.com/grafana/pyroscope)** (Grafana Pyroscope)  
+- **[intel/gprofiler](https://github.com/intel/gprofiler)** [![GitHub Repo stars](https://img.shields.io/github/stars/intel/gprofiler?style=social&color=white)](https://github.com/intel/gprofiler/stargazers)  
+  Intel Continuous Profiler / gProfiler (Apache-2.0): combines multiple sampling profilers into unified flame graphs with Kubernetes-native filtering.
 
-  Leading open-source continuous profiling database. Stores CPU, memory, and other profiles over time, supports many languages, and integrates tightly with Grafana. (Formerly Pyroscope + Phlare). AGPL-3.0. The most widely adopted open-source continuous profiler.
-
-
-
-- **[parca-dev/parca](https://github.com/parca-dev/parca)** + **[parca-dev/parca-agent](https://github.com/parca-dev/parca-agent)**  
-
-  Open-source continuous profiling system using eBPF. Agent collects stack traces with near-zero overhead (no code changes), server stores and queries profiles with Prometheus-style labels. Apache-2.0. Created and maintained by Polar Signals.
-
-
-
-- **Intel Continuous Profiler / gProfiler** (originating from Granulate)  
-
-  Open-source continuous profiler (Apache-2.0) that combines multiple sampling profilers into unified flame graphs. Supports Kubernetes-native filtering and multi-language profiling with low overhead. Evolved from gProfiler after Intel’s acquisition of Granulate.
-
-
-
-### eBPF & System-Wide Profiling
-
-
-
-- **OpenTelemetry eBPF Profiler**  
-
-  Emerging open-source whole-system, cross-language profiler under the OpenTelemetry umbrella. Focuses on broad, low-overhead collection.
-
-
-
-- **[coroot/coroot](https://github.com/coroot/coroot)**  
-
-  Open-source observability platform that uses eBPF to collect metrics, logs, traces, *and* profiling data with automatic discovery.
-
-
-
-- **Pixie** (and related eBPF observability projects)  
-
-  Open-source Kubernetes-native observability that includes dynamic eBPF-based insights useful for performance analysis.
-
-
-
-### Language-Specific & Sampling Profilers (often used continuously)
-
-
-
-- **[benfred/py-spy](https://github.com/benfred/py-spy)**  
-
-  Sampling profiler for Python. Extremely low overhead, safe for production, can attach to running processes without restart.
-
-
-
-- **async-profiler** (Java)  
-
-  Popular low-overhead sampling profiler for Java/JVM applications, frequently used in continuous or on-demand production profiling.
-
-
-
-- **pyinstrument**, **scalene**, **memray**, **line_profiler**  
-
-  High-quality open-source Python profilers (CPU, memory, line-level) that complement continuous system profilers.
-
-
-
-### Supporting Ecosystem
-
-
-
-- pprof (Go’s profiling format and tools) — widely used as the interchange format by many continuous profilers.
-
-- Flame graph visualization libraries and Grafana panels that work with Pyroscope, Parca, and others.
-
-- eBPF tooling (bpftrace, bcc, etc.) used as building blocks for custom continuous profilers.
-
-
-
-> **Tip**:  
-
+> 💡 **Tip**:  
 > - For a full open-source continuous profiling stack → **Grafana Pyroscope** (storage + UI) or **Parca** (eBPF-first, Prometheus-like).  
-
-> - For Kubernetes / node-wide zero-instrumentation → **Parca Agent** or Intel Continuous Profiler.  
-
+> - For Kubernetes / node-wide zero-instrumentation → **Parca**, **OpenTelemetry eBPF Profiler**, or **Intel gProfiler**.  
 > - Combine with OpenTelemetry for unified traces + profiles.
-
-
-
-## How to Contribute
-
-
-
-Contributions are welcome and encouraged!
-
-
-
-1. Fork the repository
-
-2. Add a new tool under the appropriate section (keep SaaS and Open-Source strictly separate)
-
-3. Use the same format: **Name** — short description + key features + license/link
-
-4. Prefer actively maintained projects with clear documentation, low overhead, and production readiness
-
-5. Submit a Pull Request
-
-
-
-Please keep descriptions neutral and factual. Open-source and self-hostable projects are the primary focus of this list.
-
-
-
-## Disclaimer
-
-
-
-This is a community-curated list for informational and educational purposes only.  
-
-Inclusion does not constitute an endorsement.  
-
-
-
-Continuous profilers collect detailed runtime data. Always review privacy, security, sampling rates, storage costs, and operational overhead before enabling them in production. Open-source solutions give maximum control but require you to operate the storage, retention, and querying layers yourself.
-
-
-
-Commercial platforms offer integrated support, longer retention, and advanced analytics; open-source stacks offer transparency, portability, and cost efficiency.
-
-
 
 ---
 
+## 🤝 How to Contribute
 
+Contributions are welcome and encouraged!
 
-**Made with ❤️ for the open-source observability community**  
+1. Fork the repository
+2. Add a new tool under the appropriate section (keep SaaS and Open-Source strictly separate)
+3. Use the same format: **Name** — short description + key features + license/link
+4. Prefer actively maintained projects with clear documentation, low overhead, and production readiness
+5. Submit a Pull Request
 
-If this list helped you, please ⭐ the repo!
+Please keep descriptions neutral and factual. Open-source and self-hostable projects are the primary focus of this list.
+
+---
+
+## ⚠️ Disclaimer
+
+This is a community-curated list for informational and educational purposes only.  
+Inclusion does not constitute an endorsement.
+
+Continuous profilers collect detailed runtime data. Always review privacy, security, sampling rates, storage costs, and operational overhead before enabling them in production. Open-source solutions give maximum control but require you to operate the storage, retention, and querying layers yourself.
+
+Commercial platforms offer integrated support, longer retention, and advanced analytics; open-source stacks offer transparency, portability, and cost efficiency.
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Continuous-Code-Profiling&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Continuous-Code-Profiling&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Continuous Code Profiling**! 🙌  
+If you found this list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new profilers or updates
+- 📢 **Sharing** it with your engineering and observability community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+**Made with ❤️ for the open-source observability community**
