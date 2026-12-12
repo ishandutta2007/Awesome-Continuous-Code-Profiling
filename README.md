@@ -36,29 +36,20 @@ This list prioritizes **open-source GitHub projects and self-hostable tools** wh
 
 ## SaaS / Hosted Platforms
 
+These are popular commercial continuous profiling and APM platforms, sorted by company size (valuation / revenue, descending):
 
-
-These are popular commercial continuous profiling and APM platforms:
-
-
-
-- **[Datadog Continuous Profiler](https://www.datadoghq.com/product/code-profiling/)** — Always-on production profiler tightly integrated with Datadog APM, metrics, and traces.
-
-- **[Polar Signals Cloud](https://www.polarsignals.com/)** — Hosted continuous profiling service (eBPF-based) built by the creators of Parca.
-
-- **[Grafana Cloud (Pyroscope)](https://grafana.com/products/cloud/)** — Managed offering of Grafana Pyroscope with seamless Grafana integration.
-
-- **[New Relic](https://newrelic.com/)** — Full-stack observability platform with continuous code-level profiling.
-
-- **[Dynatrace](https://www.dynatrace.com/)** — AI-powered observability with automatic continuous profiling and code-level insights.
-
-- **[AppDynamics](https://www.appdynamics.com/)** — Enterprise APM with code-level diagnostics and profiling capabilities.
-
-- **[Elastic Observability / Profiling](https://www.elastic.co/observability)** — Elastic’s continuous profiling offering integrated with Elasticsearch and Kibana.
-
-- **[JProfiler](https://www.ej-technologies.com/products/jprofiler/overview.html)** — Popular commercial Java profiler (more traditional/session-based, also used in production scenarios).
-
-- **Amazon CodeGuru Profiler**, **Google Cloud Profiler**, and similar cloud-native managed profilers.
+| Product | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Amazon CodeGuru Profiler](https://aws.amazon.com/codeguru/)** | Cloud-native continuous profiler for JVM and Python applications on AWS. | ~$0.005 per sampling hour (beyond free tier) | Free for the first 36,000 sampling hours/month | Amazon / AWS (~$3T market cap; AWS ~$169B annualized revenue) |
+| **[Google Cloud Profiler](https://cloud.google.com/profiler)** | Low-overhead continuous CPU and heap profiler for Go, Java, Node.js, and Python on GCP. | $0 (included with Google Cloud) | Free forever; subject to API quotas (deployments/day & update requests/min) | Google / Alphabet (~$2T+ market cap) |
+| **[AppDynamics](https://www.appdynamics.com/)** | Enterprise APM with code-level diagnostics and profiling capabilities (Cisco / Splunk Observability). | $6/month per CPU core (Infrastructure); $33/month (Premium); $50/month (Enterprise) | 30-day free trial with restricted deep code-level diagnostics and retention | Cisco (acquired AppDynamics for $3.7B; Cisco ~$200B+ market cap) |
+| **[Datadog Continuous Profiler](https://www.datadoghq.com/product/code-profiling/)** | Always-on production profiler tightly integrated with Datadog APM, metrics, and traces. | $19–$23/host/month (standalone); $40/host/month (APM Enterprise, billed annually) | 14-day full-platform free trial; permanent free tier covers up to 5 hosts (1-day metric retention, no APM/Profiler) | Datadog (~$59B EV / ~$4.5B FY26E revenue) |
+| **[Dynatrace](https://www.dynatrace.com/)** | AI-powered observability with automatic continuous profiling and code-level insights. | $0.01 per memory-GiB-hour (~$58/month for an 8 GiB host) | 15-day full-platform free trial (no permanent free tier) | Dynatrace (~$14B market cap / ~$2.18B TTM revenue) |
+| **[Grafana Cloud (Pyroscope)](https://grafana.com/products/cloud/)** | Managed offering of Grafana Pyroscope with seamless Grafana integration. | $19/month (Pro base) + ~$0.05/GB process, ~$0.40/GB write, ~$0.10/GB/mo retain | Free forever: 50 GB profile ingestion/month, 14-day retention | Grafana Labs (~$9B valuation / $600M+ ARR) |
+| **[New Relic](https://newrelic.com/)** | Full-stack observability platform with continuous code-level profiling. | $10 for 1st Full Platform user ($99/user/mo additional, Standard) + $0.40/GB ingest | Free forever: 100 GB/month ingest (hard stop), 1 Full Platform user, unlimited Basic users, 8-day retention | New Relic (acquired for ~$6.5B) |
+| **[Elastic Observability / Profiling](https://www.elastic.co/observability)** | Elastic’s eBPF-based Universal Profiling integrated with Elasticsearch and Kibana. | $99/month (Elastic Cloud Standard tier) | 14-day free trial with full Universal Profiling access | Elastic N.V. (~$1.87B TTM revenue) |
+| **[Polar Signals Cloud](https://www.polarsignals.com/)** | Hosted eBPF-based continuous profiling service built by the creators of Parca. | $50 per 100 million samples/month | 14-day free trial of Pro tier with rate limits (no permanent free tier) | Dash0 (acquired Polar Signals; Dash0 valued at $1B) |
+| **[JProfiler](https://www.ej-technologies.com/products/jprofiler/overview.html)** | Commercial Java profiler for production and development environments. | $549 one-time (Single Developer perpetual license); $2,199 (Floating license) | 10-day fully functional free trial (no feature restrictions) | ej-technologies GmbH (privately held, undisclosed revenue; 30,000+ customers) |
 
 
 
