@@ -62,7 +62,7 @@ These are popular commercial continuous profiling and APM platforms, sorted by c
 
 ## 🛠️ Open-Source GitHub Projects
 
-Open-source continuous profilers, eBPF agents, and flame graph tools that can be self-hosted—sorted by GitHub stars (descending):
+Open-source continuous profilers, eBPF agents, and flame graph tools that can be self-hosted—sorted by GitHub_Stars (descending):
 
 - **[brendangregg/FlameGraph](https://github.com/brendangregg/FlameGraph)** [![GitHub Repo stars](https://img.shields.io/github/stars/brendangregg/FlameGraph?style=social&color=white)](https://github.com/brendangregg/FlameGraph/stargazers)  
   The canonical stack trace visualizer that converts profiled stack samples into interactive SVG flame graphs for CPU and memory analysis.
